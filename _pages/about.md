@@ -52,7 +52,7 @@ My research interests are primarily focused on autonomous driving, with a partic
 
 [PAD: Policy-Aware Data Valuation for Autonomous Driving](https://perfectxu88.github.io/PAD/)
 
-**Chengkai Xu**, Yicheng Guo, Jiaqi Liu, Yiming Cui, Shiyu Fang, Peng Hang, Hao Zhang, Jian Sun, Arxiv 2026. [Code](https://github.com/PerfectXu88/PAD), [Project Page](https://perfectxu88.github.io/PAD/)
+**Chengkai Xu**, Yicheng Guo, Jiaqi Liu, Yiming Cui, Shiyu Fang, Peng Hang, Hao Zhang, Jian Sun, AAAI 2027. [Code](https://github.com/PerfectXu88/PAD), [Project Page](https://perfectxu88.github.io/PAD/)
 </div>
 </div>
 
